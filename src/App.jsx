@@ -1,6 +1,6 @@
 import './App.css'
-import Navigation from './Component/Navigation '
-import Home from './pages/Home.JSX'
+import Navigation from './Component/Navigation'
+import Home from './pages/Home.jsx'
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import Upload from './pages/Upload';
 import VerifyDocument from './pages/Verifikasi';
