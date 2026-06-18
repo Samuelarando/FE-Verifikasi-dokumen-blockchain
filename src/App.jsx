@@ -1,6 +1,6 @@
 import './App.css'
 import Navigation from './Component/Navigation'
-import Home from './pages/Home.jsx'
+import Home from './pages/Home'
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import Upload from './pages/Upload';
 import VerifyDocument from './pages/Verifikasi';
@@ -16,8 +16,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
-
-       
+        
         <Route path="/upload" element={
           <PrivateRoute>
             <Upload />
@@ -33,4 +32,5 @@ function App() {
     </Router>
   );
 }
+
 export default App;
