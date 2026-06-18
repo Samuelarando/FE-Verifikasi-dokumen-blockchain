@@ -1,0 +1,50 @@
+.navigasi {
+ font-family: 'Poppins', sans-serif;
+  background-color: rgba(27, 6, 65, 0.8); /* lebih transparan & smooth */
+  position: fixed;
+  left: 50%;
+  bottom: 30px;
+  transform: translateX(-50%);
+  width: fit-content;
+  padding: 10px 20px;
+  border-radius: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  z-index: 10;
+}
+
+
+.navigasi ul {
+  display: flex;
+  gap: 15px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.navigasi a {
+  color: #f0f0f0;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.navigasi li:hover a {
+  color: #ffd700;
+}
+
+
+.logout-button {
+  margin-left: auto;
+  margin-right: 20px;
+  padding: 8px 16px;
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background-color: #dc2626;
+}

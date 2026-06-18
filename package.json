@@ -1,0 +1,24 @@
+{
+  "name": "verifikasi-dokumen-digital",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@react-three/drei": "9.77.1",
+    "@react-three/fiber": "8.13.7",
+    "axios": "^1.10.0",
+    "gsap": "3.12.5",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-router-dom": "^7.6.1",
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^3.1.0",
+    "vite": "^4.5.0"
+  }
+}
